@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="230" viewBox="0 0 480 230" role="img" aria-label="LegalBridge">
+<rect x="1" y="1" width="478" height="228" rx="12" fill="#111821" stroke="#212B38"/>
+<rect x="1" y="1" width="4" height="228" rx="2" fill="#5EEAD4"/>
+<text x="28" y="40" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#F5B544">04 / featured</text>
+<text x="28" y="74" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#E2E8F0">LegalBridge</text>
+<text x="28" y="102" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#8A99AD">Voice-first Hindi and English assistant that simplifies</text>
+<text x="28" y="123" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#8A99AD">Indian legal documents and flags predatory clauses with</text>
+<text x="28" y="144" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#8A99AD">a 0-100 risk meter.</text>
+<rect x="28" y="178" width="50" height="26" rx="13" fill="none" stroke="#212B38"/>
+<text x="53" y="195" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#5EEAD4">HTML</text>
+<rect x="85.6" y="178" width="124" height="26" rx="13" fill="none" stroke="#212B38"/>
+<text x="147" y="195" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#5EEAD4">Web Speech API</text>
+</svg>

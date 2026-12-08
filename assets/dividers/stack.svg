@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="248" viewBox="0 0 1000 248" role="img" aria-label="Technology stack">
+<rect x="1" y="1" width="998" height="246" rx="12" fill="#111821" stroke="#212B38"/>
+<text x="28" y="53" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#F5B544">languages</text>
+<rect x="190" y="34" width="73" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="227" y="53" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Python</text>
+<rect x="273" y="34" width="106" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="326" y="53" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">TypeScript</text>
+<rect x="389" y="34" width="106" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="442" y="53" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">JavaScript</text>
+<rect x="505" y="34" width="106" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="558" y="53" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">HTML / CSS</text>
+<text x="28" y="105" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#F5B544">ai &amp; data</text>
+<rect x="190" y="86" width="106" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="243" y="105" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Gemini API</text>
+<rect x="306" y="86" width="106" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="359" y="105" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Claude API</text>
+<rect x="422" y="86" width="98" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="471" y="105" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">MediaPipe</text>
+<rect x="530" y="86" width="122" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="591" y="105" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">scikit-learn</text>
+<rect x="662" y="86" width="73" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="699" y="105" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Pandas</text>
+<rect x="745" y="86" width="73" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="782" y="105" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Plotly</text>
+<text x="28" y="157" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#F5B544">web</text>
+<rect x="190" y="138" width="65" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="222" y="157" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">React</text>
+<rect x="265" y="138" width="81" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="306" y="157" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Next.js</text>
+<rect x="356" y="138" width="81" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="397" y="157" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Express</text>
+<rect x="448" y="138" width="65" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="480" y="157" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Flask</text>
+<rect x="523" y="138" width="90" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="568" y="157" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Tailwind</text>
+<rect x="622" y="138" width="57" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="651" y="157" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Vite</text>
+<rect x="689" y="138" width="40" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="709" y="157" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">D3</text>
+<text x="28" y="209" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#F5B544">backend &amp; ship</text>
+<rect x="190" y="190" width="180" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="280" y="209" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Supabase / Postgres</text>
+<rect x="380" y="190" width="73" height="30" rx="15" fill="none" stroke="#212B38"/>
+<text x="416" y="209" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#E2E8F0">Vercel</text>
+</svg>

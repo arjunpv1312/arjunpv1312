@@ -12,7 +12,7 @@
 
 ## About
 
-BTech student in AI & Data Science at JCT College of Engineering and Technology, Coimbatore, from Kerala. I build working AI applications end to end: model calls, a backend that holds up, and an interface people can actually use. Aiming for AI engineering roles.
+BTech student in AI & Data Science at JCT College of Engineering and Technology, Coimbatore, from Kerala. I build working AI applications end to end: LLM calls, a backend, and a usable interface. Aiming for AI engineering roles.
 
 <img src="./assets/dividers/divider.svg" alt="" width="100%">
 
@@ -42,12 +42,12 @@ BTech student in AI & Data Science at JCT College of Engineering and Technology,
 
 ## Stack
 
-<img src="./assets/dividers/stack.svg" alt="Languages: Python, TypeScript, JavaScript, HTML and CSS, C++. AI and data: Gemini API, Claude API, MediaPipe, scikit-learn, Pandas, Plotly. Web: React, Next.js, Express, Flask, Tailwind, Vite, D3. Backend and shipping: Supabase and Postgres, Vercel, Git and GitHub." width="100%">
+<img src="./assets/dividers/stack.svg" alt="Languages: Python, TypeScript, JavaScript, HTML and CSS. AI and data: Gemini API, Claude API, MediaPipe, scikit-learn, Pandas, Plotly. Web: React, Next.js, Express, Flask, Tailwind, Vite, D3. Backend and shipping: Supabase and Postgres, Vercel." width="100%">
 
 <img src="./assets/dividers/divider.svg" alt="" width="100%">
 
 <div align="center">
 
-Open to internships and collaboration. Email is the fastest route.
+Email is the fastest way to reach me.
 
 </div>
