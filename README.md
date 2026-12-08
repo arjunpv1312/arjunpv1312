@@ -1,64 +1,78 @@
-# 🤖 Arjun PV
-**AI Engineer | ML Developer | Google Gemini Ambassador**
+# 👋 Hey, I'm Arjun PV
 
-📍 Kerala, India | 📧 Pvarjun527@gmail.com | 🔗 [LinkedIn](https://LinkedIn.com/in/arjun-pv1312) | 🐙 [GitHub](https://github.com/arjunpv1312)
+### AI & Machine Learning Developer | Python Developer | Building with AI
 
----
+I enjoy building practical applications using Artificial Intelligence, Machine Learning and modern web technologies. I'm interested in turning ideas into useful software and continuously exploring emerging technologies.
 
-## ⚡ About
-
-BTech AI & Data Science student (2nd year) at JCT College. Ranked #57 nationally (Career Readiness 2026). 
-Deployed 3 production AI apps with Gemini API. 20+ certifications. Currently researching AI tools at InAmigos.
-
----
-
-## 🛠️ Stack
-
-**Languages:** Python • C++ • SQL • JavaScript • Bash
-
-**ML/AI:** TensorFlow • PyTorch • Google Gemini • Claude API • LangChain • Hugging Face
-
-**Cloud:** Google Cloud Run • AWS (EC2, S3, Lambda) • Docker
-
-**Tools:** Flask • Git • Docker • Jupyter • VS Code
+- 🤖 Exploring AI, Machine Learning and Generative AI
+- 💻 Building projects with Python and modern development tools
+- 🧠 Learning about LLMs, Deep Learning and intelligent applications
+- 🚀 Interested in creating useful, real-world technology solutions
+- 📍 Kerala, India
 
 ---
 
-## 🚀 Top Projects
+## 🛠️ Tech Stack
 
-| Project | Tech | Impact |
-|---------|------|--------|
-| **AI Resume Pro** | Gemini API, Cloud Run, Python | AI resume analyzer, deployed production |
-| **AI Mock Interviewer** | Gemini API, Cloud Run, Python | Real-time interview prep, performance feedback |
-| **Portfolio Website** | Flask, JavaScript, Bootstrap | 100% responsive, 11 animated sections |
+**Languages**
 
----
+Python · C++ · SQL · JavaScript
 
-## 🏆 Wins
+**AI & Machine Learning**
 
-- 🏅 **#57 Nationally** — Career Readiness 2026 (5,000+)
-- 🤖 **India AI Buildathon** — 40,000+ competitors
-- ⭐ **Google Gemini Ambassador** — Invite-only
-- 🚀 **3 Production AI Apps** — Live with Gemini
-- 📚 **20+ Certifications** — Google, Infosys, Kaggle, NASSCOM
+TensorFlow · PyTorch · Google Gemini · Claude API · LangChain · Hugging Face
 
----
+**Web Development**
 
-## 📚 Learning
+HTML · CSS · JavaScript · Flask · Bootstrap
 
-- Deep Learning → CNNs, RNNs, Vision Transformers
-- LLMs & Fine-tuning → Prompt engineering, Model adaptation
-- RAG Systems → Semantic search, Knowledge graphs
-- Model Optimization → Quantization, Pruning
-- Computer Vision → Detection, Segmentation
-- NLP → Text generation, Dialogue systems
-- AI Ethics → Fairness, Bias detection
+**Tools & Cloud**
+
+Git · GitHub · Docker · Jupyter Notebook · VS Code · Google Cloud · AWS
 
 ---
 
-## 🔗 Connect
+## 🚀 Featured Projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://LinkedIn.com/in/arjun-pv1312)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/arjunpv1312)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:Pvarjun527@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-70A5FD?style=flat-square&logo=vercel&logoColor=white)](https://personal-portfolio--serenayt06.replit.app)
+| Project                                                                 | Description                        | Technologies          |
+| ----------------------------------------------------------------------- | ---------------------------------- | --------------------- |
+| [AI Resume Analyzer](https://github.com/arjunpv1312/AI-Resume-Analyzer) | AI-powered resume analysis project | TypeScript            |
+| [Portfolio Website](https://github.com/arjunpv1312/portfolio)           | Personal developer portfolio       | Flask, JavaScript     |
+| [ShoPperZ](https://github.com/arjunpv1312/ShoPperZ)                     | E-commerce frontend website        | HTML, CSS, JavaScript |
+| [Student Management](https://github.com/arjunpv1312/student_management) | Student management application     | Python                |
+
+---
+
+## 📚 Currently Exploring
+
+- Deep Learning and Neural Networks
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Computer Vision
+- Natural Language Processing
+- AI-powered application development
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=arjunpv1312&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=arjunpv1312\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=arjunpv1312&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=arjunpv1312\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=arjunpv1312&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=arjunpv1312\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 🌐 Let's Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/arjun-pv1312/)
+- 🌍 [Portfolio](https://personal-portfolio--serenayt06.replit.app)
+- 🐙 [GitHub](https://github.com/arjunpv1312)
+
+---
+
+\<p align="center">   \<i>Always learning. Always building. Always exploring what's possible with technology.\</i> \</p>
