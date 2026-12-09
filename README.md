@@ -13,7 +13,7 @@
 
 ## About
 
-BTech student in AI & Data Science, from Kerala. I build working AI applications end to end: LLM calls, a backend, and a usable interface. Aiming for AI engineering roles.
+BTech student in AI & Data Science, I build working AI applications end to end: LLM calls, a backend, and a usable interface. Aiming for AI engineering roles.
 
 <img src="./assets/dividers/divider.svg" alt="" width="100%">
 
