@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero/hero.gif" alt="Terminal animation: Arjun PV, AI, data and full-stack developer, AI and Data Science student. Shipped: interview-coach, resume-analyzer, finora." width="100%">
+<img src="./assets/hero/hero.gif" alt="Terminal animation: Arjun PV, AI, data and full-stack developer. Shipped: interview-coach, resume-analyzer, finora." width="100%">
 
 <br>
 
@@ -8,12 +8,11 @@
 
 </div>
 
-
 <img src="./assets/dividers/divider.svg" alt="" width="100%">
 
 ## About
 
-BTech student in AI & Data Science, I build working AI applications end to end: LLM calls, a backend, and a usable interface. Aiming for AI engineering roles.
+AI & Data Science developer. I build working AI applications end to end: LLM calls, a backend, and a usable interface. Aiming for AI engineering roles.
 
 <img src="./assets/dividers/divider.svg" alt="" width="100%">
 
@@ -24,8 +23,6 @@ BTech student in AI & Data Science, I build working AI applications end to end: 
 <a href="https://github.com/arjunpv1312/AI-Resume-Analyzer"><img src="./assets/projects/resume-analyzer.svg" alt="AI Resume Analyzer: BM25 ATS scoring with OCR and an itemized score ledger" width="100%"></a>
 
 <a href="https://github.com/arjunpv1312/tally-client-portal"><img src="./assets/projects/finora.svg" alt="FINORA Tally Portal: TallyPrime to Supabase to Next.js dashboard" width="100%"></a>
-
-
 
 <table>
 <tr>
