@@ -8,6 +8,7 @@
 
 </div>
 
+
 <img src="./assets/dividers/divider.svg" alt="" width="100%">
 
 ## About
@@ -23,6 +24,8 @@ BTech student in AI & Data Science, from Kerala. I build working AI applications
 <a href="https://github.com/arjunpv1312/AI-Resume-Analyzer"><img src="./assets/projects/resume-analyzer.svg" alt="AI Resume Analyzer: BM25 ATS scoring with OCR and an itemized score ledger" width="100%"></a>
 
 <a href="https://github.com/arjunpv1312/tally-client-portal"><img src="./assets/projects/finora.svg" alt="FINORA Tally Portal: TallyPrime to Supabase to Next.js dashboard" width="100%"></a>
+
+
 
 <table>
 <tr>
