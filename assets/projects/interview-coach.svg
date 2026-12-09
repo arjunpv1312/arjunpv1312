@@ -1,19 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="230" viewBox="0 0 480 230" role="img" aria-label="AI Interview Coach">
-<rect x="1" y="1" width="478" height="228" rx="12" fill="#111821" stroke="#212B38"/>
-<rect x="1" y="1" width="4" height="228" rx="2" fill="#5EEAD4"/>
-<text x="28" y="40" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#F5B544">01 / featured</text>
-<text x="28" y="74" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#E2E8F0">AI Interview Coach</text>
-<text x="28" y="102" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#8A99AD">Adaptive, resume-grounded technical interview coaching.</text>
-<text x="28" y="123" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#8A99AD">Profiles, resumes and session history sit in a</text>
-<text x="28" y="144" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#8A99AD">client-side AES-256-GCM + PBKDF2 vault.</text>
-<rect x="28" y="178" width="79" height="26" rx="13" fill="none" stroke="#212B38"/>
-<text x="68" y="195" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#5EEAD4">React 19</text>
-<rect x="115.2" y="178" width="94" height="26" rx="13" fill="none" stroke="#212B38"/>
-<text x="162" y="195" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#5EEAD4">TypeScript</text>
-<rect x="217.2" y="178" width="72" height="26" rx="13" fill="none" stroke="#212B38"/>
-<text x="253" y="195" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#5EEAD4">Express</text>
-<rect x="297.0" y="178" width="35" height="26" rx="13" fill="none" stroke="#212B38"/>
-<text x="314" y="195" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#5EEAD4">D3</text>
-<rect x="339.8" y="178" width="94" height="26" rx="13" fill="none" stroke="#212B38"/>
-<text x="387" y="195" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#5EEAD4">Gemini SDK</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="236" viewBox="0 0 480 236" role="img" aria-label="AI Interview Coach">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient></defs>
+<rect width="480" height="236" rx="14" fill="#000000"/>
+<rect x="1" y="1" width="478" height="234" rx="13" fill="none" stroke="url(#g)" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="28" y="22" width="56" height="4" rx="2" fill="url(#g)"/>
+<text x="28" y="52" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#A78BFA">01 / featured</text>
+<text x="28" y="86" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="url(#g)">AI Interview Coach</text>
+<text x="28" y="114" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#9A9AB0">Adaptive, resume-grounded technical interview coaching.</text>
+<text x="28" y="135" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#9A9AB0">Profiles, resumes and session history sit in a</text>
+<text x="28" y="156" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#9A9AB0">client-side AES-256-GCM + PBKDF2 vault.</text>
+<rect x="28" y="186" width="79" height="26" rx="13" fill="#A78BFA" fill-opacity=".10" stroke="#A78BFA" stroke-opacity=".6"/>
+<text x="68" y="203" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#A78BFA">React 19</text>
+<rect x="115" y="186" width="94" height="26" rx="13" fill="#A78BFA" fill-opacity=".10" stroke="#A78BFA" stroke-opacity=".6"/>
+<text x="162" y="203" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#A78BFA">TypeScript</text>
+<rect x="217" y="186" width="72" height="26" rx="13" fill="#A78BFA" fill-opacity=".10" stroke="#A78BFA" stroke-opacity=".6"/>
+<text x="253" y="203" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#A78BFA">Express</text>
+<rect x="297" y="186" width="35" height="26" rx="13" fill="#A78BFA" fill-opacity=".10" stroke="#A78BFA" stroke-opacity=".6"/>
+<text x="314" y="203" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#A78BFA">D3</text>
+<rect x="340" y="186" width="94" height="26" rx="13" fill="#A78BFA" fill-opacity=".10" stroke="#A78BFA" stroke-opacity=".6"/>
+<text x="387" y="203" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,monospace" font-size="11.5" fill="#A78BFA">Gemini SDK</text>
 </svg>

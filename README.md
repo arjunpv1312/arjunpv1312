@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero/hero.gif" alt="Terminal animation: Arjun PV, AI and ML developer. Student focused on LLM apps, computer vision and full-stack. Shipped: interview-coach, resume-analyzer, finora, legalbridge." width="100%">
+<img src="./assets/hero/hero.gif" alt="Terminal animation: Arjun PV, AI, ML and full-stack developer, AI and Data Science student. Shipped: interview-coach, resume-analyzer, finora, fruit-destroyer." width="100%">
 
 <br>
 
@@ -25,7 +25,7 @@ BTech student in AI & Data Science at JCT College of Engineering and Technology,
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/arjunpv1312/tally-client-portal"><img src="./assets/projects/finora.svg" alt="FINORA Tally Portal: TallyPrime to Supabase to Next.js dashboard" width="100%"></a></td>
-<td width="50%"><a href="https://github.com/arjunpv1312/legal-assistant-antigravity"><img src="./assets/projects/legalbridge.svg" alt="LegalBridge: voice-first Hindi and English legal literacy assistant" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/arjunpv1312/ai-camera-fruit-cut"><img src="./assets/projects/fruit-destroyer.svg" alt="AI Hands Fruit Destroyer: webcam game controlled by dual-hand MediaPipe tracking" width="100%"></a></td>
 </tr>
 </table>
 
@@ -34,7 +34,6 @@ BTech student in AI & Data Science at JCT College of Engineering and Technology,
 | Project | What it does | Stack |
 |---|---|---|
 | [Lumiq](https://github.com/arjunpv1312/Lumiq) | Upload a CSV, get automated EDA, sentiment analysis, a Plotly dashboard and a PDF report | Python, Flask, scikit-learn |
-| [AI Hands Fruit Destroyer](https://github.com/arjunpv1312/ai-camera-fruit-cut) | Webcam game controlled by dual-hand tracking, with math and nutrition modes | React, TypeScript, MediaPipe |
 | [EcoTrack](https://github.com/arjunpv1312/ecotrack-carbon-platform) · [live](https://ecotrack-carbon-platform.vercel.app) | Carbon footprint calculator with AI-written tips and a ranked action plan | JavaScript, Claude API |
 | [Keerthi](https://github.com/arjunpv1312/keerthi-assistant) | Local voice chat assistant, speech in English, Malayalam, Tamil or Hindi | Python, Flask, Claude API |
 
