@@ -12,15 +12,13 @@
 
 ## About
 
-AI & Data Science developer building machine learning, NLP and Generative AI applications end to end: the model, the API behind it, and the interface people actually use.
+I build AI applications end to end and ship them: the LLM pipeline, the backend, and the interface people use. Every project below links to its code.
 
-- **Ranked #57 nationally** (top 1% of 5,000+) in the Career Readiness Challenge 2026
-- **Most Deployable Project** at Tech for Good 2026, among 23 teams (built with a team of 3)
-- **Interned** at Horizon TechX (AI & Data Science) and InAmigos Foundation (Web Development), shipping Lumiq and AI Interview Coach
-- **Benchmarked four TF-IDF text classifiers** to 94.2% F1 and 0.964 ROC-AUC, served through a live prediction endpoint
-- **Work with:** Python, TypeScript, Flask, FastAPI, React, Gemini API, Celery, Redis, PostgreSQL, Docker, Google Cloud Run
+- **AI Interview Coach**: resume-grounded mock interviews on the Gemini API, with an encrypted client-side vault for user data
+- **AI Resume Analyzer**: transparent ATS scoring (Okapi BM25 plus rule checks) with OCR for scanned resumes
+- **FINORA**: TallyPrime accounting data synced into Supabase and shown in a Next.js dashboard, protected by Postgres Row Level Security
 
-Aiming for AI engineering roles.
+Focused on LLM applications and data products, aiming for AI engineering roles.
 
 <img src="./assets/dividers/divider.svg" alt="" width="100%">
 
