@@ -12,7 +12,15 @@
 
 ## About
 
-AI & Data Science developer. I build working AI applications end to end: LLM calls, a backend, and a usable interface. Aiming for AI engineering roles.
+AI & Data Science developer building machine learning, NLP and Generative AI applications end to end: the model, the API behind it, and the interface people actually use.
+
+- **Ranked #57 nationally** (top 1% of 5,000+) in the Career Readiness Challenge 2026
+- **Most Deployable Project** at Tech for Good 2026, among 23 teams (built with a team of 3)
+- **Interned** at Horizon TechX (AI & Data Science) and InAmigos Foundation (Web Development), shipping Lumiq and AI Interview Coach
+- **Benchmarked four TF-IDF text classifiers** to 94.2% F1 and 0.964 ROC-AUC, served through a live prediction endpoint
+- **Work with:** Python, TypeScript, Flask, FastAPI, React, Gemini API, Celery, Redis, PostgreSQL, Docker, Google Cloud Run
+
+Aiming for AI engineering roles.
 
 <img src="./assets/dividers/divider.svg" alt="" width="100%">
 
